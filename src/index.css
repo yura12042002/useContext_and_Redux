@@ -1,0 +1,32 @@
+/* :root {
+  --bg-color: #131111;
+  --text-color: #ded8d8;
+  --border-color: #fff;
+}
+
+[data-theme="dark"] {
+  --bg-color: #eacfcf;
+  --text-color: #232020;
+  --border-color: #302d2d;
+} */
+
+
+.dark {
+  --bg-color: #393939;
+  --text-color: #fff;
+  --border-color: #fff;
+}
+
+.light{
+  --bg-color: #fff;
+  --text-color: #232020;
+  --border-color: #302d2d;
+}
+
+/* body.dark {
+ background-color: var(--bg-color);
+}
+
+body.light {
+ background-color: var(--bg-color);
+} */

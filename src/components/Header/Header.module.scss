@@ -1,0 +1,26 @@
+.header {
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+}
+
+.active {
+  color: blue;
+}
+
+.decoration {
+  list-style: none;
+  text-decoration: none;
+  color: var(--text-color);
+  display: flex;
+  gap: 30px;
+}
+
+.size {
+  font-size: 30px;
+}
+
+
