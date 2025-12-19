@@ -10,7 +10,7 @@ import Content from "./components/Content/Content";
 function App() {
   return (
     <>
-      <Header />  
+      <Header />
       <Content />
       <Routes>
         <Route path="/" element={<Home />}>
@@ -28,3 +28,7 @@ function App() {
 }
 
 export default App;
+
+// - Компонент `<Content />` рендерится вне роутов — он отображается на всех страницах, перенести в Home.
+// - Используется синтаксис `<Route>children</Route>`, здесь он не нужен, сделать одиночный Route.
+// - Пути маршрутов (`/Profile`, `/Settings`) не совпадают по регистру с путями в Header.

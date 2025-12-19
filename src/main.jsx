@@ -16,3 +16,5 @@ createRoot(document.getElementById("root")).render(
     </LanguegeProvider>
   </BrowserRouter>
 );
+
+// - Импортирован `StrictMode`, но не используется.

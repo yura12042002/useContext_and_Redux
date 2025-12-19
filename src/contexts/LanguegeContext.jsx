@@ -1,19 +1,20 @@
 import { createContext, useState } from "react";
-import './../utils/i18n'
+import i18n from "../utils/i18n";
 
 const LanguegeContext = createContext();
 
 const LanguegeProvider = ({ children }) => {
   const [lang, setLang] = useState(() => {
     const saveLang = localStorage.getItem("lang");
-    if (saveLang === "EN" || saveLang === "RU") {
+    if (saveLang === "en" || saveLang === "ru") {
       return saveLang;
     }
-    return "EN";
+    return "en";
   });
 
-  const toggleLang = () => {
-    setLang((prev) => (prev === "EN" ? "RU" : "EN"));
+  const toggleLang = (lang) => {
+    setLang(lang);
+    i18n.changeLanguage(lang);
   };
 
   return (
@@ -23,6 +24,4 @@ const LanguegeProvider = ({ children }) => {
   );
 };
 
-
-
-export {LanguegeContext, LanguegeProvider}
+export { LanguegeContext, LanguegeProvider }

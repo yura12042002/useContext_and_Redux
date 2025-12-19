@@ -28,13 +28,13 @@ const Content = () => {
   return (
     <body className={clsx(style.bgc, theme)}>
       <div className={style.container}>
-        <h1 className={style.title}>{t('welcomeMessage')}, Андрей!</h1>
-        <h3 className={style.subTitle} style={{marginBottom: '20px'}}>
-          Небольшая песочница для отработки темы и языка
+        <h1 className={style.title}>{t('welcome')}</h1>
+        <h3 className={style.subTitle} style={{ marginBottom: '20px' }}>
+          {t('subtitle')}
         </h3>
         <div className="Cards" style={{ display: "flex", gap: "10px", flexWrap: 'wrap' }}>
           {data.map((card) => (
-            <Card 
+            <Card
               key={card.id}
               title={card.title}
               subtitle={card.id}
@@ -48,3 +48,6 @@ const Content = () => {
 };
 
 export default Content;
+
+
+// - Используется `<body>` внутри React-компонента — это запрещено.
